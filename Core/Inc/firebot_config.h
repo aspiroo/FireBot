@@ -22,9 +22,9 @@
                                        turn on the spot before driving      */
 
 /* ---- Driving (0..1000 = 0..100 % PWM) --------------------------------- */
-#define FB_SPEED_SEARCH     600     /* turning on the spot while searching   */
-#define FB_SPEED_TURN       650     /* turning toward the flame              */
-#define FB_SPEED_DRIVE      600     /* driving forward                       */
+#define FB_SPEED_SEARCH     900     /* turning on the spot while searching   */
+#define FB_SPEED_TURN       900     /* turning toward the flame              */
+#define FB_SPEED_DRIVE      800     /* driving forward                       */
 #define FB_STEER_DIV          8     /* curve toward the flame while driving:
                                        smaller = sharper, bigger = gentler  */
 #define FB_STOP_CM           20     /* stop this far from the flame          */
