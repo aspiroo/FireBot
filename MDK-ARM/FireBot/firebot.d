@@ -24,5 +24,4 @@ firebot/firebot.o: ..\Core\Src\firebot.c ..\Core\Inc\main.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_pwr.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim_ex.h \
-  ..\Core\Inc\firebot.h ..\Core\Inc\firebot_config.h \
-  ..\Core\Inc\fb_drivers.h ..\Core\Inc\fb_oled.h
+  ..\Core\Inc\firebot.h ..\Core\Inc\ssd1306.h

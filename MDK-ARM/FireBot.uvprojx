@@ -396,6 +396,21 @@
           <GroupName>Application/User/Core</GroupName>
           <Files>
             <File>
+              <FileName>firebot.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Core\Src\firebot.c</FilePath>
+            </File>
+            <File>
+              <FileName>firebot.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\firebot.h</FilePath>
+            </File>
+            <File>
+              <FileName>main.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\main.h</FilePath>
+            </File>
+            <File>
               <FileName>main.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Core/Src/main.c</FilePath>
@@ -411,44 +426,14 @@
               <FilePath>../Core/Src/stm32f1xx_hal_msp.c</FilePath>
             </File>
             <File>
-              <FileName>fb_drivers.c</FileName>
+              <FileName>ssd1306.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\ssd1306.h</FilePath>
+            </File>
+            <File>
+              <FileName>ssd1306.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\Core\Src\fb_drivers.c</FilePath>
-            </File>
-            <File>
-              <FileName>fb_oled.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Core\Src\fb_oled.c</FilePath>
-            </File>
-            <File>
-              <FileName>firebot.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Core\Src\firebot.c</FilePath>
-            </File>
-            <File>
-              <FileName>fb_drivers.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Core\Inc\fb_drivers.h</FilePath>
-            </File>
-            <File>
-              <FileName>fb_oled.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Core\Inc\fb_oled.h</FilePath>
-            </File>
-            <File>
-              <FileName>firebot.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Core\Inc\firebot.h</FilePath>
-            </File>
-            <File>
-              <FileName>firebot_config.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Core\Inc\firebot_config.h</FilePath>
-            </File>
-            <File>
-              <FileName>main.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Core\Inc\main.h</FilePath>
+              <FilePath>..\Core\Src\ssd1306.c</FilePath>
             </File>
           </Files>
         </Group>

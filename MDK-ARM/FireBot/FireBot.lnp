@@ -1,11 +1,10 @@
 --cpu Cortex-M3
 "firebot\startup_stm32f103xb.o"
+"firebot\firebot.o"
 "firebot\main.o"
 "firebot\stm32f1xx_it.o"
 "firebot\stm32f1xx_hal_msp.o"
-"firebot\fb_drivers.o"
-"firebot\fb_oled.o"
-"firebot\firebot.o"
+"firebot\ssd1306.o"
 "firebot\stm32f1xx_hal_gpio_ex.o"
 "firebot\stm32f1xx_hal_adc.o"
 "firebot\stm32f1xx_hal_adc_ex.o"
